@@ -38,7 +38,7 @@
 | `restaurant_id` | integer | not null, unique, indexed |
 | `user_id` | integer | not null, unique, indexed |
 | `party_size` | integer | not null |
-| `date` | string | not null |
+| `date` | datetime | not null |
 | `start_time` | integer | not null |
 | `session_token` | string | not null |
 | `status` | string | default: "PENDING", null: false |
