@@ -40,7 +40,6 @@
 | `party_size` | integer | not null |
 | `date` | datetime | not null |
 | `start_time` | integer | not null |
-| `session_token` | string | not null |
 | `status` | string | default: "PENDING", null: false |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
