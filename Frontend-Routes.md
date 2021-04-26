@@ -1,24 +1,30 @@
 ## Frontend Routes
 
-`/`
-* Splash
+* `/`
+  * Splash
 
-`/login`
-* SessionForm
+* `/favorites`
+   * FavoritesForm
 
-`/signup`
-* SessionForm
+* `/login`
+   * SessionForm
 
-`/users/:userId`
-* ProfileComponent
-* ReviewsIndex
-* ReviewsIndexItem
+* `/reservations/`
+   * ReservationForm
 
-`/restaurants/new`
-* RestaurantsForm
+* `/restaurants/new`
+   * RestaurantsForm
 
-`/restaurants/:restaurantId`
-* RestaurantsShow
+* `/restaurants/:restaurantId`
+   * RestaurantsShow
 
-`/restaurants/:restaurantId/edit`
-* RestaurantForm
+* `/restaurants/:restaurantId/edit`
+   * RestaurantForm
+
+* `/signup`
+   * SessionForm
+
+* `/users/:userId`
+   * ProfileComponent
+   * ReviewsIndex
+   * ReviewsIndexItem
