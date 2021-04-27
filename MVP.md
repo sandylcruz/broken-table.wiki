@@ -15,6 +15,8 @@ BrokenTable, a Resy clone, is a restaurant reservation application that allows u
 * Logged in users can create restaurants
 * Users can upload photos for restaurants
 
+## AWS S3 Hosting
+
 ## Filter restaurants by map location
 * Users can move map to display restaurants that are within map boundaries
 
