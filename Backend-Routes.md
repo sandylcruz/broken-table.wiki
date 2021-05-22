@@ -5,10 +5,12 @@
 
 ## API Endpoints
 ### `favorites`
-* `POST /api/likes` - like a restaurant
-* `DELETE /api/likes/:id` - unlike a restaurant
+* `POST /api/restaurants/:restaurant_id/:favorite` - like a restaurant
+* `DELETE /api/restaurants/:restaurant_id/:favorite` - unlike a restaurant
 
 ### `reservations`
+* `POST /api/restaurants/:restaurant_id/reservations` - create a reservation
+* `DELETE /api/restaurants/:restaurant_id/reservations` - cancel a reservation
 
 ### `restaurants`
 * `GET api/restaurants` - returns relevant restaurants (filtered by data/params)
@@ -16,6 +18,7 @@
 * `POST api/restaurants` - creates a restaurant
 
 ### `reviews`
+* `GET api/reviews` - create a review
 
 ### `session`
 * `POST /api/session` - log in
