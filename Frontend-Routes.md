@@ -1,16 +1,13 @@
 ## Frontend Routes
 
 * `/`
-  * Splash
+  * Search
 
-* `/favorites`
-   * FavoritesForm
+* `/account`
+   * AccountContainer
 
 * `/login`
-   * SessionForm
-
-* `/reservations/`
-   * ReservationForm
+   * LoginForm
 
 * `/restaurants/new`
    * RestaurantsForm
@@ -22,9 +19,7 @@
    * RestaurantForm
 
 * `/signup`
-   * SessionForm
+   * SignupForm
 
-* `/users/:userId`
-   * ProfileComponent
-   * ReviewsIndex
-   * ReviewsIndexItem
+* `/*`
+   * NotFound
