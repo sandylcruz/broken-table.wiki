@@ -1,5 +1,5 @@
 # Sample State
-
+```
 {
   entities: {
     restaurants: {
@@ -81,5 +81,3 @@
   },
   session: { id: 62 }
 }
-
-
